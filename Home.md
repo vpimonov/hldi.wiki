@@ -53,7 +53,7 @@ graph TD;
     end
 
     H<-->|USB HID|C[Controller];
-    C-->|Forwdrd, Backward, F_PWM, B_PWM|M;
+    C-->|Forward, Backward, F_PWM, B_PWM|M;
     C-->|STEP,DIR|S;
     M-->X;
     S-->Y;
