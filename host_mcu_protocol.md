@@ -119,4 +119,4 @@ int	res: 30;
 | 3 | 0x00000000 | Запрет прерываний |
 | 3 | 0x05fa0000 | Сброс МК |
 | 4 | 0x1ffff7e0 | С этого адреса запрашивается 2 байта - размер флеша |
-| 4 | 0x1ffff7e8 | С этого адреса запрашивается 3 чего?, а из ответа берется 12 байт ID |
+| 4 | 0x1ffff7e8 | С этого адреса запрашивается 12 байт UID<br> UID[31:0]: X and Y coordinates on the wafer expressed in BCD format<br>UID[39:32]: WAF_NUM[7:0] Wafer number 8-bit unsigned number)<br>UID[63:40]: LOT_NUM[23:0] Lot number (ASCII encoded)<br>UID[95:64]: LOT_NUM[55:24] Lot number (ASCII encoded)<br>0x1FFFF7AC - адрес для серии STM32F0<br>0x1FFFF7E8 - адрес для серии STM32F1<br>0x1FFF7A10 - адрес для серии STM32F4|
